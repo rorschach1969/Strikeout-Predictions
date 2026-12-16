@@ -295,7 +295,7 @@ bb9_kbb = (bb9c)*(kbbc);
 run;
 
 title "Polynomial Forward w/ Centered Variables Selection Residuals";
-PROC REG data = quadratic_forward;
+PROC REG data = quadratic_forward_center;
 MODEL SO = IP hrbb hr_balls ip_strikes K_9 k9ip strikes_k9 bb_kbb balls_kbb k9_kbb bb9_kbb/ vif stb ;
 plot student.*(IP hrbb hr_balls ip_strikes K_9 k9ip strikes_k9 bb_kbb balls_kbb k9_kbb bb9_kbb);
 plot student.*predicted.;
